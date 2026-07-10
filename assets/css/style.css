@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family:"Manrope", sans-serif;
+
+}
+
+a {
+    text-decoration: none;
+    color: #162946;
+}
+
+nav{
+    font-size: 19px;
+    padding: 13px;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.home-page{
+    padding-left:600px
+}
+
+.about-page{
+    padding-left: 45px;
+}
+
+.cars-page{
+    padding-left: 45px;
+}
+
+.contact-page{
+    padding-left: 45px;
+}
+
+.navigation-bar {
+    padding:0px 30px;
+}
