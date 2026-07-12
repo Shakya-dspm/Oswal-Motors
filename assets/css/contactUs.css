@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family:"Manrope", sans-serif;
+
+}
+
+a {
+    text-decoration: none;
+    color: #162946;
+}
+
+nav{
+    display: flex;
+    font-size: 19px;
+    padding: 13px;
+    justify-content: center;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+
+.home-page{
+    margin-left:1150px
+}
+
+.about-page{
+    margin-left: 45px;
+}
+
+.cars-page{
+    margin-left: 45px;
+}
+
+.contact-page{
+    margin-left: 45px;
+}
+
+.navigation-bar {
+    padding:0px 30px;
+}
+
+.container{
+    box-sizing: border-box;
+    background-color: black;
+    padding: 40px 0px;
+}
+
+.heading {
+    color: rgba(242, 236, 236, 0.902);
+    display: flex;
+    justify-content: center;
+    font-size: 250%;
+    font-family: "Raleway", sans-serif;
+}
+
